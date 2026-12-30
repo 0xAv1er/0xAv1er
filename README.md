@@ -46,7 +46,7 @@ Basically I use `Next.js` / `React` for web, `Electron` / `Tauri` / `SwiftUI` fo
 - 🎨 [Murasaki](https://github.com/0xAv1er/murasaki) — 5-layer living design engineering workbench
 - 🃏 [River](https://github.com/0xAv1er/river) — Solo vs. AI Texas Hold'em coach desktop app built with `Electron` & `Mastra` ([Site](https://0xav1er.github.io/river/))
 - 📖 [Cloak](https://github.com/0xAv1er/cloak) — Minimalist translucent stealth reader built with `Tauri 2` & `Rust` ([Site](https://0xav1er.github.io/cloak/))
-- 🧪 [Mendeleev](https://github.com/0xAv1er/antigravity-mendeleev) — Zero-dependency LLM telemetry panel (`101 Md`)
+- 🧪 [Antigravity Plugins](https://github.com/0xAv1er/antigravity-plugins) — Zero-dependency Google Antigravity plugin suite (`Mendeleev`, `mcode-subagent`, `dsh-subagent`)
 
 ### Overview
 
