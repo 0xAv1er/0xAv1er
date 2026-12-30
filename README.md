@@ -22,5 +22,6 @@
 <a href="https://xav1er.com/posts/when-ai-makes-building-free-what-is-your-moat">当 AI 把做产品的成本打成零，你的护城河还剩什么？</a><br>
 <a href="https://xav1er.com/posts/post-se-ai-delivery-00-preface">当人类不再垄断“思考的产物”</a><br>
 <a href="https://xav1er.com/posts/post-se-ai-delivery-01-language-and-world">语言与世界：一台“猜词”机器，是怎么看见世界的？</a><br>
+
 <!-- BLOG-POST-LIST:END -->
 </p>
