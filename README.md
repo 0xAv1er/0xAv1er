@@ -1,52 +1,37 @@
-<h1 align="center"> Hi 👋, I'm Xav1er!</h1>
+# Xav1er
 
-<h3 align="center">“正在向所有玩家高奏您的MVP凯歌：Blitz Kids——有为青年（StatTrak™）”</h3>
+> *Software Engineer · Indie Builder · Hangzhou*  
+> *"正在向所有玩家高奏您的 MVP 凯歌：Blitz Kids — 有为青年（StatTrak™）"*
 
-<div align="center">
+Engineering at **NetEase**, transitioning toward **Forward Deployed Engineer (FDE)**.  
+I break engineering problems down to first principles — building open-source AI delivery protocols, indie desktop & native apps, and writing long-form notes on software architecture.
 
-[![website](https://img.shields.io/badge/Website-000?logo=nextdotjs&logoColor=fff)](https://xav1er.com)
-[![studio](https://img.shields.io/badge/Studio-000?logo=nextdotjs&logoColor=fff)](https://reflux.studio)
-[![zhihu](https://img.shields.io/badge/%40Xav1er-0084FF?logo=zhihu&logoColor=fff)](https://www.zhihu.com/people/xav1ersue)
-[![tiktok](https://img.shields.io/badge/%40Vanilla_Sky-000?logo=tiktok&logoColor=fff)](https://www.douyin.com/user/MS4wLjABAAAAhpUiBNvLM5sc3SOp2arxQS6hGT8c0eTWkq9XcypOgX4)
-[![bilibili](https://img.shields.io/badge/%40Xav1erSue-00A1D6?logo=bilibili&logoColor=fff)](https://space.bilibili.com/12253098)
-[![x](https://img.shields.io/badge/%40Xav1erSue-000?logo=x&logoColor=fff)](https://x.com/Xav1erSue)
+[xav1er.com](https://xav1er.com) · [X `@0xAv1er`](https://x.com/0xAv1er) · [Bilibili](https://space.bilibili.com/12253098) · [Zhihu](https://www.zhihu.com/people/xav1ersue) · [Douyin](https://www.douyin.com/user/MS4wLjABAAAAhpUiBNvLM5sc3SOp2arxQS6hGT8c0eTWkq9XcypOgX4) · [hi@xav1er.com](mailto:hi@xav1er.com)
 
-</div>
+---
 
-Hi, I'm Xav1er, a graduate of *HDU* and currently a Front-End Developer at *Goodme*.
+### Selected Works
 
-They say the best time to plant a tree was ten years ago, and the second best is now. That moment has become the soil for *REFLUX* — my one-person software studio, where I now nurture dreams with code.
+| Project | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **[Rivo](https://github.com/0xAv1er/rivo)** | 4-phase AI software delivery protocol with upstream-first revision & adversarial review | `Claude Code` `Codex` `Skills` | [Site](https://0xav1er.github.io/rivo/) |
+| **[Vero](https://github.com/0xAv1er/vero)** | 5-phase human-led AI writing workflow with dual cold-read review | `Claude Code` `Codex` `Skills` | [Site](https://0xav1er.github.io/vero/) |
+| **[Murasaki](https://github.com/0xAv1er/murasaki)** | 5-layer living design engineering workbench with isolated Changes & Exception Ledger | `Electron` `React` `TypeScript` | [Repo](https://github.com/0xAv1er/murasaki) |
+| **[River](https://github.com/0xAv1er/river)** | Solo vs. AI Texas Hold'em coach with structured persona agents & hand replay | `Electron` `Mastra` `libSQL` | [Site](https://0xav1er.github.io/river/) |
+| **[Cloak](https://github.com/0xAv1er/cloak)** | Minimalist translucent desktop reader with TXT/EPUB parsing & global boss key | `Tauri 2` `Rust` `React` | [Site](https://0xav1er.github.io/cloak/) |
+| **[Mendeleev](https://github.com/0xAv1er/antigravity-mendeleev)** | Zero-dependency LLM telemetry sidebar for context breakdown, cache hit & quota | `Node.js` `Zero Deps` | [Repo](https://github.com/0xAv1er/antigravity-mendeleev) |
 
-### Blogs & Articles
+### Selected Writing
 
-- 🚀 [如何打造一个跨平台 Tour 引导组件](https://blog.xav1er.com/p/design-a-tour-component/)
-- 🚧 [编译拦截？我来助你！🫵 🐭 🔱](https://blog.xav1er.com/p/compile-intercept/)
-- 🔗 [老项目的外链太多？我是这么处理的](https://blog.xav1er.com/p/handle-old-link/)
+- [当 AI 把做产品的成本打成零，你的护城河还剩什么？](https://xav1er.com/posts/when-ai-makes-building-free-what-is-your-moat)
+- [专题 · 后软件工程时代的 AI 交付（序言 + 5 篇长文）](https://xav1er.com/series/ai-delivery)
+  - [驯服复杂：从托勒密的本轮到软件的架构](https://xav1er.com/posts/post-se-ai-delivery-02-taming-complexity)
+  - [理解的消亡：当生成变得免费，谁来为系统建立认知？](https://xav1er.com/posts/post-se-ai-delivery-03-death-of-understanding)
+  - [御龙之术：从“古法编程”到与 AI 共舞的三年](https://xav1er.com/posts/post-se-ai-delivery-04-riding-the-dragon)
+- More essays on [xav1er.com/posts](https://xav1er.com/posts)
 
-### Tech-Stack
+### Stack
 
-Basically I use `Next.js` for web development, `Tauri` for desktop/mobile and `NestJS`/`MySQL`/`Redis`/`RabbitMQ` for back-end.
-
-![javascript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000)
-![typescript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff)
-![nodedotjs](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=fff)
-![rust](https://img.shields.io/badge/Rust-000?logo=rust&logoColor=fff)
-![react](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![redis](https://img.shields.io/badge/Redis-DD0031?logo=redis&logoColor=fff)
-![tauri](https://img.shields.io/badge/Tauri-24C8D8?logo=tauri&logoColor=fff)
-![nestjs](https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=fff)
-![rabbitmq](https://img.shields.io/badge/RabbitMQ-FF6600?logo=rabbitmq&logoColor=fff)
-![docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff)
-
-### Projects
-
-- 📖 [Cloak](https://github.com/cloak-app/cloak)(A minimalist stealth novel reader built with `Tauri`)
-- ✨ [Code Glow](https://github.com/Xav1erSue/code-glow)(A VSC extension to make your code has text glow effect)
-- 🎵 [RTC Bridge](https://github.com/Xav1erSue/rtc-bridge)(A simple video stream processing project achieves WebRTC and RTSP bidirectional conversion)
-- 🚀 [Tour](https://github.com/Xav1erSue/tour)(a cross-platform tour component.)
-
-### Overview
-<p>
-  <img height="180em" src="https://github-readme-stats-rouge-pi.vercel.app/api?username=Xav1erSue&theme=buefy&show_icons=true&hide_border=true" />
-  <img height="180em" src="https://github-readme-stats-rouge-pi.vercel.app/api/top-langs/?username=Xav1erSue&theme=buefy&layout=compact&hide_border=true" />
-</p>
+- **Web & AI** — TypeScript, React, Next.js, Tailwind CSS, Mastra, Claude Code / Codex
+- **Desktop & Native** — Electron, Tauri 2, Rust, SwiftUI, Kotlin Compose
+- **Backend & Ops** — Node.js, NestJS, PostgreSQL, Redis, Docker, GitHub Actions
