@@ -1,0 +1,27 @@
+name: Latest blog posts
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    name: Update README with latest blog posts
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Update README
+        uses: gautamkrishnar/blog-post-workflow@1.9.8
+        with:
+          feed_list: "https://xav1er.com/rss.xml"
+          max_post_count: "3"
+          template: '<a href="$url">$title</a><br>$newline'
+          tag_post_pre_newline: "true"
+          enable_keepalive: "false"
+          commit_message: "chore: update recent essays from RSS"
